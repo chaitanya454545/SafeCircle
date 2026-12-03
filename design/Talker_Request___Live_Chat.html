@@ -1,0 +1,455 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Talker Request &amp; Live Chat — SafeCircule</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="1e7938704528cab2===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#2E7D67',
+        'success': '#156B56',
+        'warning': '#8F4B14',
+        'light-primary': '#481D53',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#61346B',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#156B56',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#A4F2D7',
+        'light-on-secondary-container': '#00382B',
+        'light-tertiary': '#2A3300',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#3E4B00',
+        'light-on-tertiary-container': '#FAFFE2',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF8FA',
+        'light-on-background': '#1B1B1D',
+        'light-surface': '#FBF8FA',
+        'light-surface-dim': '#DCD9DB',
+        'light-surface-bright': '#FBF8FA',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3F5',
+        'light-surface-container': '#F0EDEF',
+        'light-surface-container-high': '#EAE7E9',
+        'light-surface-container-highest': '#E4E2E4',
+        'light-on-surface': '#1B1B1D',
+        'light-surface-variant': '#EDDEEA',
+        'light-on-surface-variant': '#4D444D',
+        'light-outline': '#7F747E',
+        'light-outline-variant': '#D0C3CE',
+        'light-inverse-surface': '#303032',
+        'light-inverse-on-surface': '#F3F0F2',
+        'light-inverse-primary': '#ECB3F4',
+        'dark-primary': '#ECB3F4',
+        'dark-on-primary': '#491E54',
+        'dark-primary-container': '#61346B',
+        'dark-on-primary-container': '#FDD6FF',
+        'dark-secondary': '#88D5BC',
+        'dark-on-secondary': '#00382B',
+        'dark-secondary-container': '#00614C',
+        'dark-on-secondary-container': '#A4F2D7',
+        'dark-tertiary': '#BECF78',
+        'dark-on-tertiary': '#2B3400',
+        'dark-tertiary-container': '#3E4B00',
+        'dark-on-tertiary-container': '#D9EB91',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131315',
+        'dark-on-background': '#E4E2E4',
+        'dark-surface': '#131315',
+        'dark-surface-dim': '#131315',
+        'dark-surface-bright': '#39393B',
+        'dark-surface-container-lowest': '#0E0E10',
+        'dark-surface-container-low': '#1B1B1D',
+        'dark-surface-container': '#1F1F21',
+        'dark-surface-container-high': '#2A2A2B',
+        'dark-surface-container-highest': '#353436',
+        'dark-on-surface': '#E4E2E4',
+        'dark-surface-variant': '#4D444D',
+        'dark-on-surface-variant': '#D0C3CE',
+        'dark-outline': '#998D98',
+        'dark-outline-variant': '#4D444D',
+        'dark-inverse-surface': '#E4E2E4',
+        'dark-inverse-on-surface': '#303032',
+        'dark-inverse-primary': '#7C4D85',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Newsreader"', 'sans-serif'],
+        'headline': ['"Newsreader"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;family=Newsreader:opsz,wght@6..72,500;6..72,600&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-screen flex flex-col">
+
+  <!-- Shared Top Navigation -->
+  <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+    <div class="max-w-[1200px] mx-auto px-page-margin py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+      <a href="../landing/Landing.html" class="flex items-center gap-gutter-sm text-light-primary rounded">
+        <span class="material-symbols-outlined text-[24px]" aria-hidden="true">diversity_3</span>
+        <span data-design-text-token="title-lg" class="font-headline text-title-lg text-light-primary">SafeCircule</span>
+      </a>
+
+      <nav aria-label="Primary navigation" class="flex flex-wrap items-center gap-gutter-md">
+        <a href="../landing/Landing.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary">Home</a>
+        <a href="../talker-session/TalkerSession.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary underline underline-offset-4">Talker Space</a>
+        <a href="../listener-portal/ListenerPortal.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary">Listener Portal</a>
+        <a href="../help-directory/HelpDirectory.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary">Help Directory</a>
+        <a href="../moderator-console/ModeratorConsole.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary">Moderator</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm">
+        <span data-design-text-token="label-md" class="font-label text-label-md px-gutter-sm py-gutter-xs rounded-full bg-light-surface-variant text-light-on-surface-variant">Asha (Talker)</span>
+        <button type="button" onclick="openUrgentHelp()" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-xs min-h-[40px] rounded-full bg-light-error-container text-light-on-error-container hover:bg-light-error hover:text-light-on-error transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">emergency</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Urgent Help</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-[1040px] w-full mx-auto px-page-margin py-gutter-xl flex flex-col gap-gutter-lg">
+
+    <!-- Flow Stage Switcher (lets reviewer test any stage immediately) -->
+    <div class="flex flex-wrap items-center justify-between gap-gutter-sm bg-light-surface-container-low border border-light-outline-variant rounded-md px-gutter-md py-gutter-sm">
+      <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Session Stage:</span>
+      <div class="flex flex-wrap items-center gap-gutter-xs">
+        <button type="button" onclick="setStage(&#39;request&#39;)" id="btnStageRequest" class="px-gutter-md py-gutter-xs rounded-full text-label-md font-label bg-light-primary text-light-on-primary">1. Request</button>
+        <button type="button" onclick="setStage(&#39;queue&#39;)" id="btnStageQueue" class="px-gutter-md py-gutter-xs rounded-full text-label-md font-label bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant">2. Waiting Queue</button>
+        <button type="button" onclick="setStage(&#39;chat&#39;)" id="btnStageChat" class="px-gutter-md py-gutter-xs rounded-full text-label-md font-label bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant">3. Live 1-to-1 Chat</button>
+        <button type="button" onclick="setStage(&#39;ended&#39;)" id="btnStageEnded" class="px-gutter-md py-gutter-xs rounded-full text-label-md font-label bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant">4. Post-Session</button>
+      </div>
+    </div>
+
+    <!-- STAGE 1: Request & Hours Disclosure -->
+    <section id="stageRequest" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-xl flex flex-col gap-gutter-lg">
+      <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+        <span data-component-id="badge-status-success" data-component-type="badge" data-component-variant="success" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container">
+          <span class="w-2 h-2 rounded-full bg-light-secondary"></span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Staffed Hours Active · 09:00–23:00 IST</span>
+        </span>
+        <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Estimated wait: ~4 mins</span>
+      </div>
+
+      <div>
+        <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">Request a peer listener</h1>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-gutter-xs">
+          You may share a brief optional note about what is on your mind. Only one active request is permitted at a time.
+        </p>
+      </div>
+
+      <label class="flex flex-col gap-gutter-xs">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Optional context for listener (max 160 chars)</span>
+        <textarea id="requestNote" rows="3" maxlength="160" placeholder="e.g. Feeling overwhelmed with work transitions and just want someone to listen." class="w-full px-gutter-md py-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary"></textarea>
+      </label>
+
+      <div class="flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-sm border-t border-light-outline-variant">
+        <a href="../help-directory/HelpDirectory.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary hover:underline">Need clinical or crisis help instead?</a>
+        <button type="button" onclick="setStage(&#39;queue&#39;)" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm min-h-[44px] rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Request a Listener</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- STAGE 2: Waiting Queue -->
+    <section id="stageQueue" class="hidden bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-xl flex flex-col items-center text-center gap-gutter-lg">
+      <div class="w-14 h-14 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center">
+        <span class="material-symbols-outlined text-[28px]" aria-hidden="true">hourglass_top</span>
+      </div>
+
+      <div class="flex flex-col gap-gutter-xs max-w-md">
+        <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Looking for an available peer listener</h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+          Your request is in the queue during staffed hours. Matches are not guaranteed; you can cancel anytime or browse verified help resources while you wait.
+        </p>
+      </div>
+
+      <div class="px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container-low border border-light-outline-variant font-mono text-mono-md text-light-primary tabular-nums">
+        Elapsed wait: <span id="waitClock">00:14</span>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-center gap-gutter-md">
+        <button type="button" onclick="setStage(&#39;request&#39;)" class="px-gutter-lg py-gutter-sm min-h-[44px] rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-variant font-label text-label-lg">
+          Cancel Request
+        </button>
+        <a href="../help-directory/HelpDirectory.html" class="px-gutter-lg py-gutter-sm min-h-[44px] rounded-full bg-light-surface-container-lowest text-light-primary border border-light-outline-variant hover:bg-light-surface-variant inline-flex items-center font-label text-label-lg">
+          Open Help Directory
+        </a>
+        <button type="button" onclick="setStage(&#39;chat&#39;)" class="px-gutter-lg py-gutter-sm min-h-[44px] rounded-full bg-light-secondary text-light-on-secondary hover:opacity-90 font-label text-label-lg">
+          Simulate Listener Match →
+        </button>
+      </div>
+    </section>
+
+    <!-- STAGE 3: Live 1-to-1 Text Session -->
+    <section id="stageChat" class="hidden grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+      <div class="lg:col-span-8 bg-light-surface-container-lowest border border-light-outline-variant rounded-md flex flex-col overflow-hidden">
+        <!-- Chat Header -->
+        <div class="px-gutter-lg py-gutter-md bg-light-surface-container-low border-b border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="w-2.5 h-2.5 rounded-full bg-light-secondary" aria-hidden="true"></span>
+            <div>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Rohan · Approved Peer Listener</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Private 1-to-1 text session · Not clinical care</p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-gutter-xs">
+            <button type="button" onclick="openReportModal()" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-variant font-label text-label-md">
+              Block &amp; Report
+            </button>
+            <button type="button" onclick="setStage(&#39;ended&#39;)" class="px-gutter-md py-gutter-xs rounded-full bg-light-error-container text-light-on-error-container border border-light-error hover:bg-light-error hover:text-light-on-error font-label text-label-md">
+              End Session
+            </button>
+          </div>
+        </div>
+
+        <!-- Messages -->
+        <div id="chatMessages" class="p-gutter-lg flex flex-col gap-gutter-md min-h-[340px] max-h-[420px] overflow-y-auto bg-light-surface">
+          <div class="self-start max-w-[80%] bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md">
+            <p data-design-text-token="label-md" class="font-label text-label-md text-light-secondary mb-gutter-xs">Rohan (Listener) · 14:02</p>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Hi Asha, thank you for reaching out. I am here to listen at your pace—what feels heaviest today?</p>
+          </div>
+
+          <div class="self-end max-w-[80%] bg-light-primary text-light-on-primary rounded-md p-gutter-md">
+            <p data-design-text-token="body-md" class="font-body text-body-md">Thanks Rohan. Work has been intense this week and I did not want to burden friends with it.</p>
+            <p data-design-text-token="label-md" class="font-label text-label-md opacity-80 mt-gutter-xs text-right">Sent · 14:03</p>
+          </div>
+        </div>
+
+        <!-- Network Recovery Banner (hidden until simulated) -->
+        <div id="retryBanner" class="hidden px-gutter-lg py-gutter-sm bg-light-error-container text-light-on-error-container flex items-center justify-between gap-gutter-sm">
+          <span data-design-text-token="body-md" class="font-body text-body-md">Message failed to send on weak network.</span>
+          <button type="button" onclick="retryLastMessage()" class="px-gutter-md py-gutter-xs rounded-full bg-light-error text-light-on-error font-label text-label-md">Retry Send</button>
+        </div>
+
+        <!-- Composer -->
+        <form onsubmit="sendMessage(event)" class="p-gutter-md bg-light-surface-container-low border-t border-light-outline-variant flex items-center gap-gutter-sm">
+          <input id="chatInput" type="text" placeholder="Write a message (max 500 chars)..." maxlength="500" class="flex-1 px-gutter-md py-gutter-sm min-h-[44px] rounded-full bg-light-surface-container-lowest border border-light-outline text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          <button type="submit" class="px-gutter-lg py-gutter-sm min-h-[44px] rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-lg">
+            Send
+          </button>
+        </form>
+      </div>
+
+      <!-- Session Safety Sidebar -->
+      <aside class="lg:col-span-4 bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+        <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Your controls in this session</h3>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+          You can end this conversation at any time. Blocking prevents future matches with this peer.
+        </p>
+        <button type="button" onclick="simulateNetworkFailure()" class="w-full px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-variant font-label text-label-md">
+          Simulate Weak-Network Retry
+        </button>
+        <button type="button" onclick="openUrgentHelp()" class="w-full px-gutter-md py-gutter-sm rounded-full bg-light-error-container text-light-on-error-container font-label text-label-md inline-flex items-center justify-center gap-gutter-xs">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">emergency</span>
+          <span>Urgent Help &amp; Helplines</span>
+        </button>
+      </aside>
+    </section>
+
+    <!-- STAGE 4: Post-Session & Optional Rating -->
+    <section id="stageEnded" class="hidden bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-xl flex flex-col gap-gutter-lg max-w-xl mx-auto w-full">
+      <div class="flex items-center gap-gutter-sm text-light-secondary">
+        <span class="material-symbols-outlined text-[28px]" aria-hidden="true">check_circle</span>
+        <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Session ended</h2>
+      </div>
+
+      <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+        Thank you for using SafeCircule. Optional feedback helps us measure usefulness—skipping or rating low carries no penalty.
+      </p>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">How useful was this listening session? (Optional)</span>
+        <div class="flex items-center gap-gutter-sm" id="ratingButtons">
+          <button type="button" onclick="selectRating(1, this)" class="w-11 h-11 rounded-full border border-light-outline-variant bg-light-surface-container-low font-label text-label-lg hover:border-light-primary">1</button>
+          <button type="button" onclick="selectRating(2, this)" class="w-11 h-11 rounded-full border border-light-outline-variant bg-light-surface-container-low font-label text-label-lg hover:border-light-primary">2</button>
+          <button type="button" onclick="selectRating(3, this)" class="w-11 h-11 rounded-full border border-light-outline-variant bg-light-surface-container-low font-label text-label-lg hover:border-light-primary">3</button>
+          <button type="button" onclick="selectRating(4, this)" class="w-11 h-11 rounded-full border border-light-outline-variant bg-light-surface-container-low font-label text-label-lg hover:border-light-primary">4</button>
+          <button type="button" onclick="selectRating(5, this)" class="w-11 h-11 rounded-full border border-light-outline-variant bg-light-surface-container-low font-label text-label-lg hover:border-light-primary">5</button>
+        </div>
+        <p id="ratingStatus" data-design-text-token="body-md" class="hidden font-body text-body-md text-light-secondary">Feedback recorded. Thank you.</p>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-sm border-t border-light-outline-variant">
+        <a href="../landing/Landing.html" class="px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-label text-label-lg">Return Home</a>
+        <button type="button" onclick="setStage(&#39;request&#39;)" class="px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-lg">New Request</button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Report & Block Modal -->
+  <div id="reportModal" class="hidden fixed inset-0 z-50 bg-light-on-surface/50 flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true">
+    <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg max-w-md w-full p-gutter-lg flex flex-col gap-gutter-md shadow-xl">
+      <div class="flex items-start justify-between">
+        <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Block &amp; Submit Safety Report</h2>
+        <button type="button" onclick="closeReportModal()" aria-label="Close" class="w-9 h-9 rounded-full bg-light-surface-container-low inline-flex items-center justify-center">
+          <span class="material-symbols-outlined text-[20px]">close</span>
+        </button>
+      </div>
+
+      <label class="flex flex-col gap-gutter-xs">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Report category</span>
+        <select class="rounded border border-light-outline bg-light-surface-container-lowest px-gutter-md py-gutter-sm text-body-md">
+          <option>Boundary violation or unsolicited clinical advice</option>
+          <option>Harassment or disrespectful conduct</option>
+          <option>Off-platform contact solicitation</option>
+          <option>Immediate safety concern</option>
+        </select>
+      </label>
+
+      <label class="flex flex-col gap-gutter-xs">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Optional details</span>
+        <textarea rows="3" placeholder="Share only what helps our Trust &amp; Safety team review this case." class="rounded border border-light-outline bg-light-surface-container-lowest px-gutter-md py-gutter-sm text-body-md"></textarea>
+      </label>
+
+      <p id="reportConfirm" class="hidden text-body-md text-light-secondary bg-light-secondary-container text-light-on-secondary-container p-gutter-sm rounded">
+        Report received (Case #SC-409) and pair blocked. Assigned moderator SLA: within 2 hours during staffed coverage.
+      </p>
+
+      <div class="flex items-center justify-end gap-gutter-sm">
+        <button type="button" onclick="closeReportModal()" class="px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant font-label text-label-lg">Cancel</button>
+        <button type="button" onclick="submitReport()" class="px-gutter-lg py-gutter-xs rounded-full bg-light-error text-light-on-error font-label text-label-lg">Submit &amp; Block</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Urgent Help Modal -->
+  <div id="urgentHelpModal" class="hidden fixed inset-0 z-50 bg-light-on-surface/50 flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true">
+    <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg max-w-lg w-full p-gutter-lg flex flex-col gap-gutter-md shadow-xl">
+      <div class="flex items-start justify-between">
+        <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Urgent Help &amp; Verified Helplines</h2>
+        <button type="button" onclick="closeUrgentHelp()" aria-label="Close" class="w-9 h-9 rounded-full bg-light-surface-container-low inline-flex items-center justify-center">
+          <span class="material-symbols-outlined text-[20px]">close</span>
+        </button>
+      </div>
+      <p data-design-text-token="body-md" class="font-body text-body-md bg-light-error-container text-light-on-error-container p-gutter-md rounded">
+        SafeCircule cannot dispatch emergency responders. Call Tele-MANAS (14416) or National Emergency (112) directly.
+      </p>
+      <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+        <a href="../help-directory/HelpDirectory.html" class="font-label text-label-lg text-light-primary hover:underline">Open Full Help Directory →</a>
+        <button type="button" onclick="closeUrgentHelp()" class="px-gutter-lg py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-lg">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function setStage(stage) {
+      var stages = ['request', 'queue', 'chat', 'ended'];
+      var map = { request: 'stageRequest', queue: 'stageQueue', chat: 'stageChat', ended: 'stageEnded' };
+      var btnMap = { request: 'btnStageRequest', queue: 'btnStageQueue', chat: 'btnStageChat', ended: 'btnStageEnded' };
+      stages.forEach(function(s) {
+        document.getElementById(map[s]).classList.toggle('hidden', s !== stage);
+        var b = document.getElementById(btnMap[s]);
+        if (s === stage) {
+          b.className = 'px-gutter-md py-gutter-xs rounded-full text-label-md font-label bg-light-primary text-light-on-primary';
+        } else {
+          b.className = 'px-gutter-md py-gutter-xs rounded-full text-label-md font-label bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant';
+        }
+      });
+    }
+    function sendMessage(e) {
+      e.preventDefault();
+      var input = document.getElementById('chatInput');
+      var txt = input.value.trim();
+      if (!txt) return;
+      var box = document.getElementById('chatMessages');
+      var div = document.createElement('div');
+      div.className = 'self-end max-w-[80%] bg-light-primary text-light-on-primary rounded-md p-gutter-md';
+      div.innerHTML = '<p class="font-body text-body-md"></p><p class="font-label text-label-md opacity-80 mt-gutter-xs text-right">Sent · Just now</p>';
+      div.querySelector('p').textContent = txt;
+      box.appendChild(div);
+      box.scrollTop = box.scrollHeight;
+      input.value = '';
+    }
+    function simulateNetworkFailure() {
+      document.getElementById('retryBanner').classList.remove('hidden');
+    }
+    function retryLastMessage() {
+      document.getElementById('retryBanner').classList.add('hidden');
+    }
+    function selectRating(n, btn) {
+      var btns = document.getElementById('ratingButtons').querySelectorAll('button');
+      btns.forEach(function(b) {
+        b.className = 'w-11 h-11 rounded-full border border-light-outline-variant bg-light-surface-container-low font-label text-label-lg';
+      });
+      btn.className = 'w-11 h-11 rounded-full border border-light-primary bg-light-primary text-light-on-primary font-label text-label-lg';
+      document.getElementById('ratingStatus').classList.remove('hidden');
+    }
+    function openReportModal() { document.getElementById('reportModal').classList.remove('hidden'); }
+    function closeReportModal() { document.getElementById('reportModal').classList.add('hidden'); }
+    function submitReport() {
+      document.getElementById('reportConfirm').classList.remove('hidden');
+    }
+    function openUrgentHelp() { document.getElementById('urgentHelpModal').classList.remove('hidden'); }
+    function closeUrgentHelp() { document.getElementById('urgentHelpModal').classList.add('hidden'); }
+  </script>
+
+
+</body></html>

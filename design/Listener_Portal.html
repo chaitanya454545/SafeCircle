@@ -1,0 +1,338 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Listener Portal — SafeCircule</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="1e7938704528cab2===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#2E7D67',
+        'success': '#156B56',
+        'warning': '#8F4B14',
+        'light-primary': '#481D53',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#61346B',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#156B56',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#A4F2D7',
+        'light-on-secondary-container': '#00382B',
+        'light-tertiary': '#2A3300',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#3E4B00',
+        'light-on-tertiary-container': '#FAFFE2',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF8FA',
+        'light-on-background': '#1B1B1D',
+        'light-surface': '#FBF8FA',
+        'light-surface-dim': '#DCD9DB',
+        'light-surface-bright': '#FBF8FA',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3F5',
+        'light-surface-container': '#F0EDEF',
+        'light-surface-container-high': '#EAE7E9',
+        'light-surface-container-highest': '#E4E2E4',
+        'light-on-surface': '#1B1B1D',
+        'light-surface-variant': '#EDDEEA',
+        'light-on-surface-variant': '#4D444D',
+        'light-outline': '#7F747E',
+        'light-outline-variant': '#D0C3CE',
+        'light-inverse-surface': '#303032',
+        'light-inverse-on-surface': '#F3F0F2',
+        'light-inverse-primary': '#ECB3F4',
+        'dark-primary': '#ECB3F4',
+        'dark-on-primary': '#491E54',
+        'dark-primary-container': '#61346B',
+        'dark-on-primary-container': '#FDD6FF',
+        'dark-secondary': '#88D5BC',
+        'dark-on-secondary': '#00382B',
+        'dark-secondary-container': '#00614C',
+        'dark-on-secondary-container': '#A4F2D7',
+        'dark-tertiary': '#BECF78',
+        'dark-on-tertiary': '#2B3400',
+        'dark-tertiary-container': '#3E4B00',
+        'dark-on-tertiary-container': '#D9EB91',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131315',
+        'dark-on-background': '#E4E2E4',
+        'dark-surface': '#131315',
+        'dark-surface-dim': '#131315',
+        'dark-surface-bright': '#39393B',
+        'dark-surface-container-lowest': '#0E0E10',
+        'dark-surface-container-low': '#1B1B1D',
+        'dark-surface-container': '#1F1F21',
+        'dark-surface-container-high': '#2A2A2B',
+        'dark-surface-container-highest': '#353436',
+        'dark-on-surface': '#E4E2E4',
+        'dark-surface-variant': '#4D444D',
+        'dark-on-surface-variant': '#D0C3CE',
+        'dark-outline': '#998D98',
+        'dark-outline-variant': '#4D444D',
+        'dark-inverse-surface': '#E4E2E4',
+        'dark-inverse-on-surface': '#303032',
+        'dark-inverse-primary': '#7C4D85',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Newsreader"', 'sans-serif'],
+        'headline': ['"Newsreader"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;family=Newsreader:opsz,wght@6..72,500;6..72,600&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-screen flex flex-col">
+
+  <!-- Shared Top Navigation -->
+  <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+    <div class="max-w-[1200px] mx-auto px-page-margin py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+      <a href="../landing/Landing.html" class="flex items-center gap-gutter-sm text-light-primary rounded">
+        <span class="material-symbols-outlined text-[24px]" aria-hidden="true">diversity_3</span>
+        <span data-design-text-token="title-lg" class="font-headline text-title-lg text-light-primary">SafeCircule</span>
+      </a>
+
+      <nav aria-label="Primary navigation" class="flex flex-wrap items-center gap-gutter-md">
+        <a href="../landing/Landing.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary">Home</a>
+        <a href="../talker-session/TalkerSession.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary">Talker Space</a>
+        <a href="../listener-portal/ListenerPortal.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary underline underline-offset-4">Listener Portal</a>
+        <a href="../help-directory/HelpDirectory.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary">Help Directory</a>
+        <a href="../moderator-console/ModeratorConsole.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary">Moderator</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm">
+        <span data-design-text-token="label-md" class="font-label text-label-md px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container">Rohan (Approved Listener)</span>
+        <button type="button" onclick="openUrgentHelp()" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-xs min-h-[40px] rounded-full bg-light-error-container text-light-on-error-container hover:bg-light-error hover:text-light-on-error transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">emergency</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Urgent Help</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-[1100px] w-full mx-auto px-page-margin py-gutter-xl flex flex-col gap-gutter-lg">
+
+    <!-- Mode Switcher: Active Listener Desk vs Onboarding Application -->
+    <div class="flex flex-wrap items-center justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-md">
+      <div>
+        <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">Listener Portal</h1>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Manage your availability, review limited request context, and accept or decline without penalty.</p>
+      </div>
+
+      <div class="flex items-center gap-gutter-xs">
+        <button type="button" onclick="showTab(&#39;desk&#39;)" id="tabDeskBtn" class="px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-lg">Listener Desk</button>
+        <button type="button" onclick="showTab(&#39;onboarding&#39;)" id="tabOnboardBtn" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant font-label text-label-lg">Onboarding &amp; Rules</button>
+      </div>
+    </div>
+
+    <!-- TAB 1: Active Listener Desk -->
+    <section id="deskView" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+      <!-- Availability Card -->
+      <div class="lg:col-span-4 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Availability</h2>
+          <span id="availBadge" class="px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">Available</span>
+        </div>
+
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+          Paused listeners receive zero offers. State updates within 60 seconds (FR-LIST-02).
+        </p>
+
+        <div class="flex items-center gap-gutter-sm">
+          <button type="button" onclick="setAvailability(true)" id="btnAvailOn" class="flex-1 py-gutter-sm rounded-full bg-light-secondary text-light-on-secondary font-label text-label-lg">Go Available</button>
+          <button type="button" onclick="setAvailability(false)" id="btnAvailOff" class="flex-1 py-gutter-sm rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-label-lg">Pause</button>
+        </div>
+
+        <div class="pt-gutter-sm border-t border-light-outline-variant flex flex-col gap-gutter-xs">
+          <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Today&#39;s boundaries</p>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">1 active session max · No clinical advice · Escalate urgent risk via Help Directory</p>
+        </div>
+      </div>
+
+      <!-- Incoming Request Offer Queue -->
+      <div class="lg:col-span-8 flex flex-col gap-gutter-md">
+        <div id="pausedNotice" class="hidden bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg text-center">
+          <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">You are currently paused</p>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-gutter-xs">Switch to Available when you are ready to receive peer-listening offers.</p>
+        </div>
+
+        <article id="offerCard" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-variant text-light-on-surface-variant font-label text-label-md">Incoming Request #REQ-884</span>
+            <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums">Waiting 01:42</span>
+          </div>
+
+          <div>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Anonymous Adult Talker</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-gutter-xs">
+              Note shared by talker: &#34;Feeling overwhelmed with work transitions and just want someone to listen.&#34;
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-sm border-t border-light-outline-variant">
+            <button type="button" onclick="declineOffer()" class="px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface hover:bg-light-surface-variant font-label text-label-lg">
+              Decline Without Penalty
+            </button>
+            <a href="../talker-session/TalkerSession.html" class="px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-lg inline-flex items-center gap-gutter-xs">
+              <span>Accept &amp; Open Session</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </article>
+
+        <div id="declinedNotice" class="hidden bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg flex items-center justify-between gap-gutter-md">
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Offer returned to queue. Your acceptance rate is not penalized.</p>
+          <button type="button" onclick="restoreOffer()" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-primary font-label text-label-md">Show Next Offer</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: Listener Onboarding & Conduct Rules -->
+    <section id="onboardingView" class="hidden bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-xl flex flex-col gap-gutter-lg">
+      <div>
+        <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Listener boundaries &amp; role guidance</h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-gutter-xs">
+          Applications require completing conduct acknowledgements before staff review (FR-LIST-01).
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <label class="flex items-start gap-gutter-sm p-gutter-md rounded border border-light-outline-variant bg-light-surface-container-low">
+          <input type="checkbox" checked class="mt-1 rounded border-light-outline text-light-primary">
+          <span class="font-body text-body-md text-light-on-surface">I will listen respectfully without offering medical, psychological, or legal diagnosis.</span>
+        </label>
+        <label class="flex items-start gap-gutter-sm p-gutter-md rounded border border-light-outline-variant bg-light-surface-container-low">
+          <input type="checkbox" checked class="mt-1 rounded border-light-outline text-light-primary">
+          <span class="font-body text-body-md text-light-on-surface">I will never request off-platform contact, phone numbers, or personal identifiers.</span>
+        </label>
+        <label class="flex items-start gap-gutter-sm p-gutter-md rounded border border-light-outline-variant bg-light-surface-container-low">
+          <input type="checkbox" checked class="mt-1 rounded border-light-outline text-light-primary">
+          <span class="font-body text-body-md text-light-on-surface">I know how to share verified help resources if a talker discloses immediate danger.</span>
+        </label>
+      </div>
+
+      <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+        <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">Status: Approved (v0.9)</span>
+        <button type="button" onclick="showTab(&#39;desk&#39;)" class="px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-lg">Return to Listener Desk</button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Urgent Help Modal -->
+  <div id="urgentHelpModal" class="hidden fixed inset-0 z-50 bg-light-on-surface/50 flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true">
+    <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg max-w-lg w-full p-gutter-lg flex flex-col gap-gutter-md shadow-xl">
+      <div class="flex items-start justify-between">
+        <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Urgent Help &amp; Verified Helplines</h2>
+        <button type="button" onclick="closeUrgentHelp()" aria-label="Close" class="w-9 h-9 rounded-full bg-light-surface-container-low inline-flex items-center justify-center">
+          <span class="material-symbols-outlined text-[20px]">close</span>
+        </button>
+      </div>
+      <p data-design-text-token="body-md" class="font-body text-body-md bg-light-error-container text-light-on-error-container p-gutter-md rounded">
+        SafeCircule cannot dispatch emergency responders. Share Tele-MANAS (14416) or National Emergency (112) when immediate danger is disclosed.
+      </p>
+      <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+        <a href="../help-directory/HelpDirectory.html" class="font-label text-label-lg text-light-primary hover:underline">Open Full Help Directory →</a>
+        <button type="button" onclick="closeUrgentHelp()" class="px-gutter-lg py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-lg">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function showTab(tab) {
+      document.getElementById('deskView').classList.toggle('hidden', tab !== 'desk');
+      document.getElementById('onboardingView').classList.toggle('hidden', tab !== 'onboarding');
+      document.getElementById('tabDeskBtn').className = tab === 'desk'
+        ? 'px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-lg'
+        : 'px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant font-label text-label-lg';
+      document.getElementById('tabOnboardBtn').className = tab === 'onboarding'
+        ? 'px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-lg'
+        : 'px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant font-label text-label-lg';
+    }
+    function setAvailability(avail) {
+      var badge = document.getElementById('availBadge');
+      badge.textContent = avail ? 'Available' : 'Paused';
+      badge.className = avail
+        ? 'px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md'
+        : 'px-gutter-sm py-gutter-xs rounded-full bg-light-surface-variant text-light-on-surface-variant font-label text-label-md';
+      document.getElementById('offerCard').classList.toggle('hidden', !avail);
+      document.getElementById('pausedNotice').classList.toggle('hidden', avail);
+      document.getElementById('declinedNotice').classList.add('hidden');
+    }
+    function declineOffer() {
+      document.getElementById('offerCard').classList.add('hidden');
+      document.getElementById('declinedNotice').classList.remove('hidden');
+    }
+    function restoreOffer() {
+      document.getElementById('declinedNotice').classList.add('hidden');
+      document.getElementById('offerCard').classList.remove('hidden');
+    }
+    function openUrgentHelp() { document.getElementById('urgentHelpModal').classList.remove('hidden'); }
+    function closeUrgentHelp() { document.getElementById('urgentHelpModal').classList.add('hidden'); }
+  </script>
+
+
+</body></html>

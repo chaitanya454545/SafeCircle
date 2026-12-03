@@ -1,0 +1,6 @@
+{
+  "name": "SafeCircule",
+  "description": "A safe, accessible peer-listening web experience for adults (18+) in India with explicit boundaries, verified helplines, and accountable moderation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

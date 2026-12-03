@@ -1,0 +1,312 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verified Help Directory — SafeCircule</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="1e7938704528cab2===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#2E7D67',
+        'success': '#156B56',
+        'warning': '#8F4B14',
+        'light-primary': '#481D53',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#61346B',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#156B56',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#A4F2D7',
+        'light-on-secondary-container': '#00382B',
+        'light-tertiary': '#2A3300',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#3E4B00',
+        'light-on-tertiary-container': '#FAFFE2',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF8FA',
+        'light-on-background': '#1B1B1D',
+        'light-surface': '#FBF8FA',
+        'light-surface-dim': '#DCD9DB',
+        'light-surface-bright': '#FBF8FA',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3F5',
+        'light-surface-container': '#F0EDEF',
+        'light-surface-container-high': '#EAE7E9',
+        'light-surface-container-highest': '#E4E2E4',
+        'light-on-surface': '#1B1B1D',
+        'light-surface-variant': '#EDDEEA',
+        'light-on-surface-variant': '#4D444D',
+        'light-outline': '#7F747E',
+        'light-outline-variant': '#D0C3CE',
+        'light-inverse-surface': '#303032',
+        'light-inverse-on-surface': '#F3F0F2',
+        'light-inverse-primary': '#ECB3F4',
+        'dark-primary': '#ECB3F4',
+        'dark-on-primary': '#491E54',
+        'dark-primary-container': '#61346B',
+        'dark-on-primary-container': '#FDD6FF',
+        'dark-secondary': '#88D5BC',
+        'dark-on-secondary': '#00382B',
+        'dark-secondary-container': '#00614C',
+        'dark-on-secondary-container': '#A4F2D7',
+        'dark-tertiary': '#BECF78',
+        'dark-on-tertiary': '#2B3400',
+        'dark-tertiary-container': '#3E4B00',
+        'dark-on-tertiary-container': '#D9EB91',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131315',
+        'dark-on-background': '#E4E2E4',
+        'dark-surface': '#131315',
+        'dark-surface-dim': '#131315',
+        'dark-surface-bright': '#39393B',
+        'dark-surface-container-lowest': '#0E0E10',
+        'dark-surface-container-low': '#1B1B1D',
+        'dark-surface-container': '#1F1F21',
+        'dark-surface-container-high': '#2A2A2B',
+        'dark-surface-container-highest': '#353436',
+        'dark-on-surface': '#E4E2E4',
+        'dark-surface-variant': '#4D444D',
+        'dark-on-surface-variant': '#D0C3CE',
+        'dark-outline': '#998D98',
+        'dark-outline-variant': '#4D444D',
+        'dark-inverse-surface': '#E4E2E4',
+        'dark-inverse-on-surface': '#303032',
+        'dark-inverse-primary': '#7C4D85',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Newsreader"', 'sans-serif'],
+        'headline': ['"Newsreader"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;family=Newsreader:opsz,wght@6..72,500;6..72,600&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-screen flex flex-col">
+
+  <!-- Shared Top Navigation -->
+  <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+    <div class="max-w-[1200px] mx-auto px-page-margin py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+      <a href="../landing/Landing.html" class="flex items-center gap-gutter-sm text-light-primary rounded">
+        <span class="material-symbols-outlined text-[24px]" aria-hidden="true">diversity_3</span>
+        <span data-design-text-token="title-lg" class="font-headline text-title-lg text-light-primary">SafeCircule</span>
+      </a>
+
+      <nav aria-label="Primary navigation" class="flex flex-wrap items-center gap-gutter-md">
+        <a href="../landing/Landing.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary">Home</a>
+        <a href="../talker-session/TalkerSession.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary">Talker Space</a>
+        <a href="../listener-portal/ListenerPortal.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary">Listener Portal</a>
+        <a href="../help-directory/HelpDirectory.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary underline underline-offset-4">Help Directory</a>
+        <a href="../moderator-console/ModeratorConsole.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary">Moderator</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../auth-consent/AuthConsent.html" class="inline-flex items-center justify-center px-gutter-md py-gutter-xs min-h-[40px] rounded-full bg-light-surface-container-lowest text-light-primary border border-light-outline-variant hover:bg-light-surface-variant font-label text-label-lg">Sign In</a>
+        <a href="tel:112" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-xs min-h-[40px] rounded-full bg-light-error text-light-on-error font-label text-label-lg">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">call</span>
+          <span>Call 112</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-[1100px] w-full mx-auto px-page-margin py-gutter-xl flex flex-col gap-gutter-lg">
+
+    <!-- Explicit Non-Dispatch Banner -->
+    <div class="bg-light-error-container text-light-on-error-container border border-light-error rounded-md p-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md">
+      <div class="flex items-start gap-gutter-sm max-w-2xl">
+        <span class="material-symbols-outlined text-[24px] mt-0.5" aria-hidden="true">emergency</span>
+        <div>
+          <p data-design-text-token="title-md" class="font-title text-title-md">SafeCircule is not an emergency dispatch service</p>
+          <p data-design-text-token="body-md" class="font-body text-body-md">All numbers below are human-verified from official India sources. Tap Call on supported devices or Copy Number to dial manually.</p>
+        </div>
+      </div>
+      <a href="../talker-session/TalkerSession.html" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg">Back to Session</a>
+    </div>
+
+    <!-- Search & Filter Controls -->
+    <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+      <div class="relative flex-1 min-w-[240px] max-w-md">
+        <span class="material-symbols-outlined absolute left-3 top-3 text-light-outline text-[20px]" aria-hidden="true">search</span>
+        <input id="helpSearch" type="search" oninput="filterEntries()" placeholder="Search helpline, language, or purpose..." class="w-full pl-10 pr-gutter-md py-gutter-sm min-h-[44px] rounded-full bg-light-surface-container-lowest border border-light-outline text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+      </div>
+
+      <div class="flex flex-wrap items-center gap-gutter-xs" id="filterChips">
+        <button type="button" onclick="setCategory(&#39;all&#39;, this)" class="px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-md">All Verified</button>
+        <button type="button" onclick="setCategory(&#39;24x7&#39;, this)" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant font-label text-label-md">24/7 Helplines</button>
+        <button type="button" onclick="setCategory(&#39;youth&#39;, this)" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant font-label text-label-md">Youth &amp; Adults</button>
+        <button type="button" onclick="setCategory(&#39;emergency&#39;, this)" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant font-label text-label-md">Emergency</button>
+      </div>
+    </div>
+
+    <!-- Verified Entries Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch" id="directoryGrid">
+      <article data-category="24x7" class="help-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Tele-MANAS</h2>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">Verified 01 Dec 2026</span>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Ministry of Health &amp; Family Welfare · All India</p>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface mt-gutter-xs">Free 24/7 national mental health support and counselling guidance in 20+ Indian languages.</p>
+        </div>
+        <footer class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">14416</span>
+          <div class="flex items-center gap-gutter-xs">
+            <button type="button" onclick="copyNum(&#39;14416&#39;, this)" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-primary font-label text-label-md">Copy Number</button>
+            <a href="tel:14416" class="px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-md">Call</a>
+          </div>
+        </footer>
+      </article>
+
+      <article data-category="24x7" class="help-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">KIRAN Helpline</h2>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">Verified 01 Dec 2026</span>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">DEPwD, Govt. of India · All India</p>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface mt-gutter-xs">24/7 toll-free helpline for early screening, first-aid distress support, and psychological guidance.</p>
+        </div>
+        <footer class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">1800-599-0019</span>
+          <div class="flex items-center gap-gutter-xs">
+            <button type="button" onclick="copyNum(&#39;18005990019&#39;, this)" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-primary font-label text-label-md">Copy Number</button>
+            <a href="tel:18005990019" class="px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-md">Call</a>
+          </div>
+        </footer>
+      </article>
+
+      <article data-category="youth" class="help-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">iCall Psychosocial Helpline</h2>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">Verified 28 Nov 2026</span>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">TISS Mumbai · Mon–Sat, 08:00–22:00 IST</p>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface mt-gutter-xs">Free telephone and email counselling by trained mental health professionals for adults and students.</p>
+        </div>
+        <footer class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">9152987821</span>
+          <div class="flex items-center gap-gutter-xs">
+            <button type="button" onclick="copyNum(&#39;9152987821&#39;, this)" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-primary font-label text-label-md">Copy Number</button>
+            <a href="tel:9152987821" class="px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-md">Call</a>
+          </div>
+        </footer>
+      </article>
+
+      <article data-category="emergency" class="help-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">National Emergency (ERSS)</h2>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">Verified 01 Dec 2026</span>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Government of India · 24/7 Emergency</p>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface mt-gutter-xs">Immediate police, ambulance, or medical emergency response across India.</p>
+        </div>
+        <footer class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-error tabular-nums">112</span>
+          <div class="flex items-center gap-gutter-xs">
+            <button type="button" onclick="copyNum(&#39;112&#39;, this)" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-primary font-label text-label-md">Copy Number</button>
+            <a href="tel:112" class="px-gutter-md py-gutter-xs rounded-full bg-light-error text-light-on-error font-label text-label-md">Call</a>
+          </div>
+        </footer>
+      </article>
+    </div>
+
+  </main>
+
+  <script>
+    var activeCat = 'all';
+    function setCategory(cat, btn) {
+      activeCat = cat;
+      var btns = document.getElementById('filterChips').querySelectorAll('button');
+      btns.forEach(function(b) {
+        b.className = 'px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant font-label text-label-md';
+      });
+      btn.className = 'px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-md';
+      filterEntries();
+    }
+    function filterEntries() {
+      var q = document.getElementById('helpSearch').value.toLowerCase();
+      document.querySelectorAll('.help-card').forEach(function(card) {
+        var catMatch = activeCat === 'all' || card.getAttribute('data-category') === activeCat;
+        var textMatch = !q || card.textContent.toLowerCase().indexOf(q) !== -1;
+        card.classList.toggle('hidden', !(catMatch && textMatch));
+      });
+    }
+    function copyNum(num, btn) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(num).catch(function(){});
+      }
+      var orig = btn.textContent;
+      btn.textContent = 'Copied!';
+      setTimeout(function() { btn.textContent = orig; }, 1500);
+    }
+  </script>
+
+
+</body></html>
