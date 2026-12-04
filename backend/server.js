@@ -1,5 +1,7 @@
 import 'dotenv/config';
 import express from 'express';
+import path from 'node:path';
+import { existsSync } from 'node:fs';
 import { randomBytes, randomInt, randomUUID, createHash, createHmac, timingSafeEqual } from 'node:crypto';
 import { db, transaction } from './db.js';
 
@@ -299,6 +301,18 @@ api.post('/moderation/reports/:id/close', requireAuth, requireRole('moderator','
 });
 api.use((req,res,next)=>next(fail(404,'NOT_FOUND','API endpoint not found')));
 app.use('/api/v1',api);
+const distDir = path.resolve(process.cwd(), 'dist');
+if (existsSync(distDir)) {
+  app.use(express.static(distDir, {
+    immutable: true,
+    maxAge: '1y',
+    index: false,
+  }));
+  app.get('*', (req, res, next) => {
+    if (req.path.startsWith('/api/')) return next();
+    res.sendFile(path.join(distDir, 'index.html'));
+  });
+}
 app.use((err,req,res,next) => {
   const status=Number.isInteger(err.status)?err.status:500;
   if (status>=500) console.error(JSON.stringify({event:'request_error',path:req.path,method:req.method,message:err.message,requestId:req.get('x-request-id')||null}));
