@@ -1,15 +1,16 @@
 # PROJECT MEMORY
 
 ## Current State
-- Backend implemented as an Express API with SQLite for one-instance pilot use.
+- Backend implemented as an Express API backed by MongoDB.
 - Current phase: API source created; frontend remains on its demo local-storage store.
 
 ## Completed
 - OTP sign-in, consent/profile, listener application, request matching, sessions/chat, reports/blocks, help/support, moderation case actions.
+- MongoDB connection, indexes, seed command, and password login for seeded demo accounts.
 - API, security, database, deployment, and decision notes.
 
 ## Important Decisions
-- SQLite pilot; PostgreSQL plus shared rate limiting required before horizontal scale.
+- MongoDB transactions require Atlas replica set; rate limiting remains per-process.
 - Production OTP delivery uses configured HTTPS provider; no provider credentials are present.
 
 ## Constraints
@@ -19,9 +20,10 @@
 - UI-to-API migration, production staff MFA, verified directory content, and automated API tests remain.
 
 ## Next Actions
-- Run backend smoke checks, configure OTP delivery, connect frontend flows, then add API tests.
+- Configure Atlas and OTP delivery, seed test accounts, connect frontend flows, then add API tests.
 
 ## Important Files
 - `backend/server.js`: routes, auth, validation, errors.
-- `backend/db.js`: schema and transaction helper.
+- `backend/db.js`: MongoDB connection, indexes, transaction helper.
+- `backend/seed.js`: idempotent demo data seeding.
 - `docs/API_CONTRACT.md`: route contract.

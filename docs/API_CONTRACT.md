@@ -7,6 +7,7 @@ All routes are under `/api/v1`. Protected routes require `Authorization: Bearer 
 | GET | `/health` | Public | Liveness |
 | POST | `/auth/otp` | Public, rate limited | Request email code; returns opaque challenge id |
 | POST | `/auth/verify` | Public, rate limited | Verify `{challengeId,code}` and issue token |
+| POST | `/auth/password` | Seeded demo account only | Sign in to an account created by `npm run seed` |
 | GET/PATCH | `/me` | User | Read/update alias and language |
 | POST/DELETE | `/consents`, `/me` | User | Record consent; request deletion |
 | GET/POST/PATCH | `/listener-application` and `/listener-application/availability` | User | Apply and manage approved listener availability |
@@ -23,3 +24,5 @@ All routes are under `/api/v1`. Protected routes require `Authorization: Bearer 
 | POST | `/moderation/reports/:id/assign`, `/close` | Moderator/admin | Assign or close a case with audit event |
 
 Validation failures use HTTP 422, unauthenticated requests 401, forbidden actions 403, missing resources 404, request conflicts 409, and rate limits 429. OTP verification returns an access token and a public user object; it never returns password or OTP hashes.
+
+The password endpoint only authenticates users with a seeded password hash; regular user registration remains email OTP based.

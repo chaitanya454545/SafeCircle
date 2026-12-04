@@ -1,5 +1,9 @@
 # Database
 
-SQLite schema is initialized in `backend/db.js`. IDs are random UUIDs with entity prefixes. Email is unique per tenant. Foreign keys protect user/session relationships; request queue, OTP, messages, and audit history have query indexes. Match acceptance uses `BEGIN IMMEDIATE` and a conditional state transition to prevent double acceptance. Message idempotency is unique by session, sender, and client key.
+SafeCircle uses MongoDB through the official Node.js driver. `MONGODB_URI` selects the Atlas cluster, and `MONGODB_DATABASE` selects the database (default `safecircle`). Indexes are created by `backend/db.js`.
 
-The pilot uses SQLite WAL mode on persistent local storage. It has no encryption-at-rest layer. Restrict host disk access and backups; migrate to managed PostgreSQL with encryption and shared locking before multi-instance production.
+Collections include `users`, `otp_challenges`, `consents`, `listener_applications`, `session_requests`, `sessions`, `messages`, `reports`, `blocked_pairs`, `help_entries`, `support_tickets`, and `audit_events`.
+
+Tenant-aware unique indexes protect account identity, active talker requests, listener applications, message idempotency, and blocked pairs. Match acceptance and report/block persistence use MongoDB transactions, so use an Atlas replica set or another transaction-capable MongoDB deployment.
+
+The previous SQLite database is not automatically migrated. Keep a backup of it and migrate required data before switching a live deployment.

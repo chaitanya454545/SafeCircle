@@ -10,11 +10,12 @@ Render Web Service:
 Production environment variables:
 
 - `NODE_ENV=production`
+- `MONGODB_URI=<MongoDB Atlas connection string>`
+- `MONGODB_DATABASE=safecircle`
 - `JWT_SECRET=<random 32+ character secret>`
 - `OTP_DELIVERY_URL=<HTTPS OTP provider endpoint>`
 - `OTP_DELIVERY_TOKEN=<provider token, if required>`
-- `SQLITE_PATH=/var/data/safecircule.sqlite`
 - `CONSENT_NOTICE_VERSION=1`
 - `TRUST_PROXY=true`
 
-SQLite requires persistent disk and one application instance. Add a Render disk mounted at `/var/data` or migrate to PostgreSQL before horizontal scaling. `npm run dev` is a frontend-only command and is not the production Start Command.
+In Atlas, create a database user with a strong password and allow the Render service to connect through Network Access. URL-encode special characters in the connection-string password. Never commit the URI or put it in a frontend `VITE_*` variable. `npm run dev` is a frontend-only command and is not the production Start Command.

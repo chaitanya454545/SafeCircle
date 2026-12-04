@@ -15,5 +15,5 @@ Derived from the supplied frontend data model and screens. PRD details that were
 ## Assumptions
 
 - Email is the sign-in identifier, matching the current UI.
-- A single-instance SQLite deployment is used for a pilot. Multi-instance rollout requires PostgreSQL and shared rate limiting.
+- MongoDB is used for persistence; in-memory rate limiting currently assumes one API instance.
 - OTP delivery is supplied by an operator-configured HTTPS service; provider credentials are not present in the project.

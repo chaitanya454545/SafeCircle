@@ -8,7 +8,15 @@ Why: the supplied app has no database provider or DB dependency configured; a tr
 
 Alternatives considered: PostgreSQL would be the preferred shared production store but needs provider/connection configuration not included in the supplied setup.
 
-Impact: one API instance only; move to PostgreSQL and distributed rate limiting before horizontal scaling.
+Impact: this decision was superseded by DEC-003.
+
+## DEC-003 — MongoDB for Atlas deployment
+
+Decision: use the official MongoDB Node.js driver and MongoDB Atlas. Keep tenant-aware collection indexes and use transactions for matching and report/block writes.
+
+Reason: deployment is moving to MongoDB Atlas and the user requested a Mongo seed workflow.
+
+Impact: require an Atlas replica set / transaction-capable MongoDB deployment. Existing SQLite records are not automatically copied; retain the old DB and migrate explicitly if data must be preserved.
 
 Date: 2026-12-04
 

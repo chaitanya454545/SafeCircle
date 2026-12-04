@@ -2,6 +2,7 @@
 
 ## 2026-12-04
 
-- Added a SQLite-backed Express API for authentication, consent, peer matching, chat, safety reports, help, support, and moderation.
+- Migrated Express API persistence from SQLite to MongoDB.
+- Added an idempotent demo seed script and password login for seeded accounts.
 - Added package scripts for running `backend/server.js` on port 8080.
 - Added API, security, database, and deployment context.
