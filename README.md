@@ -1,20 +1,29 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# SafeCircule
 
-# Run and deploy your AI Studio app
+SafeCircule is a private peer-listening experience for adults in India. The frontend is a Vite/React app; the API is an Express service backed by SQLite for a single-instance pilot deployment.
 
-This contains everything you need to run your app locally.
+## Run locally
 
-View your app in AI Studio: https://ai.studio/apps/fdc95702-15a4-43c1-9268-8af2653ee325
+Use Node.js 22.5 or newer (Node.js 24 recommended).
 
-## Run Locally
+```sh
+npm install
+cp .env.example .env
+npm run backend
+```
 
-**Prerequisites:**  Node.js
+In a second terminal, run `npm run dev`. Vite forwards `/api` requests to the backend. For local sign-in, request an OTP; the code is written to the backend console. Set `DEV_RETURN_OTP=true` only when you want the development API to return the code directly.
 
+## Production configuration
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Set a random `JWT_SECRET` of at least 32 characters and configure `OTP_DELIVERY_URL` to a trusted HTTPS service that sends the provided one-time code to the requested email. Configure `CORS_ORIGIN`, `TRUST_PROXY`, persistent storage for `SQLITE_PATH`, and `CONSENT_NOTICE_VERSION`. Never use development OTP behavior in production.
+
+This SQLite deployment is intended for a single API instance and pilot data volume. Before running multiple API instances or a high-availability production service, migrate persistence and rate limits to a shared PostgreSQL database and shared rate-limit store.
+
+## API
+
+The API is versioned under `/api/v1`. See [docs/API_CONTRACT.md](docs/API_CONTRACT.md), [docs/SECURITY.md](docs/SECURITY.md), and [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md).
+
+## Current backend scope
+
+The API includes email OTP sign-in, consent and profile management, listener applications, request matching, sessions and idempotent chat messages, safety reports and blocks, support tickets, a public help directory, and protected moderation case actions. Production OTP delivery and the frontend's migration from its demo-only local state are deployment/integration tasks listed in [docs/TODO.md](docs/TODO.md).
